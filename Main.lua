@@ -14,7 +14,7 @@ local Rayfield = loadstring(game:HttpGet('https://sirius.menu/rayfield'))()
 
 --// Window Setup
 local Window = Rayfield:CreateWindow({
-    Name = "Hydra Productions Hub",
+    Name = "Hydra Hub",
     LoadingTitle = "Hydra Productions",
     LoadingSubtitle = "by Hydra Productions",
     ConfigurationSaving = { Enabled = false },
@@ -38,15 +38,6 @@ MainTab:CreateButton({
         TeleportService:Teleport(game.PlaceId, LocalPlayer)
     end,
 })
-
-MainTab:CreateButton({
-    Name = "Activate x2 Luck",
-    Callback = function()
-        x2Luck:FireServer()
-        print("✅ x2 Luck Activated")
-    end,
-})
-
 --// Auto Tab Variables
 local AutoStealSecretsEnabled = false
 local selectedSecrets = {}
@@ -153,7 +144,7 @@ end
 
 --// Auto Steal Toggle
 AutoTab:CreateToggle({
-    Name = "Auto Steal Secrets",
+    Name = "Auto Steal Secrets (Must click E on your own)",
     CurrentValue = false,
     Flag = "AutoStealSecrets",
     Callback = function(value)
@@ -214,7 +205,7 @@ AutoTab:CreateDropdown({
 
 --// Misc Buttons
 MiscTab:CreateButton({
-    Name = "Teleport Back to Base",
+    Name = "Teleport Back to Base [t]",
     Callback = function()
         teleportToOwnPlot()
     end
